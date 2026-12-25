@@ -3,6 +3,8 @@
 I'm a Junior Python/Django Backend Developer based in Iran,
 focused on building web applications and REST APIs.
 
+📄 [My Resume](https://github.com/rogolsanamlo/rogolsanamlo/blob/main/resume.pdf)
+
 ## Featured projects
 
 ### [Bazarak — Multi-Vendor Marketplace](https://github.com/rogolsanamlo/django-multivendor-marketplace)
