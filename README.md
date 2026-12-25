@@ -3,7 +3,7 @@
 I'm a Junior Python/Django Backend Developer based in Iran,
 focused on building web applications and REST APIs.
 
-📄 [My Resume](https://github.com/rogolsanamlo/rogolsanamlo/blob/main/resume.pdf)
+📄 [My Resume](https://rogolsanamlo.github.io/rogolsanamlo/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/roghayeh-golsanamlo-53b653458/)
 
 ## Featured projects
 
